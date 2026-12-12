@@ -1,0 +1,21 @@
+{
+  "bac": 338000.0,
+  "pv": 271133.33,
+  "ev": 236150.0,
+  "ac": 259800.0,
+  "sv": -34983.33,
+  "cv": -23650.0,
+  "spi": 0.871,
+  "cpi": 0.909,
+  "eac": 371850.0953,
+  "etc": 112050.0953,
+  "vac": -33850.0953,
+  "tcpi": 1.3024,
+  "percent_complete": 69.8669,
+  "percent_spent": 76.8639,
+  "forecast_duration_days": 103.3326,
+  "planned_duration_days": 90.0,
+  "status_day": 60,
+  "schedule_rag": "RED",
+  "cost_rag": "AMBER"
+}

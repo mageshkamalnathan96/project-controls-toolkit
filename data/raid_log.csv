@@ -1,0 +1,11 @@
+raid_id,type,description,probability,impact,status,owner,response,review_date
+R01,Risk,ERP interface vendor delivers late API changes,4,4,Open,Integration Developer,Weekly vendor checkpoint; mock API for SIT,2026-12-04
+R02,Risk,Key AP users unavailable for UAT during month-end,3,4,Open,AP Manager,Book UAT outside month-end; nominate backups,2026-12-11
+R03,Risk,Data migration finds duplicate vendor records,4,3,Open,Data Analyst,Run duplicate checks early; vendor master clean-up,2026-12-04
+R04,Risk,Security findings delay go-live,2,5,Open,InfoSec Analyst,Early security review completed (T07); track remediation weekly,2026-12-18
+R05,Risk,Regression automation behind plan reduces test coverage,3,3,Open,QA Lead,Prioritise high-risk scenarios first; add QA contractor for 2 sprints,2026-12-04
+R06,Risk,Budget overrun from integration rework,3,4,Open,Project Manager,Change control for scope; monthly EAC review with sponsor,2026-12-11
+I01,Issue,Approval workflow configuration slower than estimated,0,0,Open,Developer,Pair developer with vendor consultant for 1 week,2026-12-02
+I02,Issue,Requirements phase overran by 1.8k (rework of acceptance criteria),0,0,Closed,Business Analyst,Accepted; lessons learned logged,2026-10-30
+A01,Assumption,ERP test environment available from SIT start,0,0,Open,Application Manager,Confirm booking with infrastructure team,2026-12-04
+D01,Dependency,Finance year-end freeze blocks go-live after Dec 18,0,0,Open,Project Manager,Plan go-live before freeze or move to January,2026-12-04
