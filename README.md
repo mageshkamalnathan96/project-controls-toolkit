@@ -1,6 +1,6 @@
 # Project Controls Toolkit: Earned Value, Critical Path & RAID
 
-![CI](https://github.com/YOUR-GITHUB-USERNAME/project-controls-toolkit/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mageshkamalnathan96/project-controls-toolkit/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![pytest](https://img.shields.io/badge/tests-43%20passing-brightgreen)
 ![PMI](https://img.shields.io/badge/method-PMI%20EVM%20%7C%20CPM-1f3a5f)
 
